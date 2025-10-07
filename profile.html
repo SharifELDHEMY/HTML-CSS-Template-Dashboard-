@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/normalization.css" />
+
+  <link rel="stylesheet" href="css/framework.css" />
+  <link rel="stylesheet" href="css/master.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/all.min.css" />
+  <title>Profile</title>
+</head>
+
+<body>
+  <div class="page d-flex">
+    <div class="sidebar p-20 bg-white p-relative">
+      <h3 class="m-t p-relative txt-c">Elzero</h3>
+      <ul class="txt-l p-relative">
+        <li class=" rud-6">
+          <a href="index.html" class="black txt-c">
+            <i class="fa-solid fa-chart-bar fa-fw black"></i>
+            <span class="">Dashbord</span>
+          </a>
+        </li>
+        <li class="  rud-6">
+          <a href="settings.html" class="black">
+            <i class="fa-solid fa-gear fa-fw"></i>
+            <span>settings</span>
+          </a>
+        </li>
+        <li class="rud-6 active">
+          <a href="profile.html" class="black">
+            <i class="fa-regular fa-user fa-fw"></i>
+            <span>Profile</span>
+          </a>
+        </li>
+        <li class="rud-6">
+          <a href="projects.html" class="black">
+            <i class="fa-solid fa-diagram-project fa-fw"></i>
+            <span>Projects</span>
+          </a>
+        </li>
+        <li class="rud-6">
+          <a href="courses.html" class="black">
+            <i class="fa-solid fa-graduation-cap fa-fw"></i>
+            <span>Courses</span>
+          </a>
+        </li>
+        <li class="rud-6">
+          <a href="friends.html" class="black">
+            <i class="fa-regular fa-circle-user fa-fw"></i>
+            <span>Friends</span>
+          </a>
+        </li>
+        <li class="rud-6">
+          <a href="files.html" class="black">
+            <i class="fa-regular fa-file fa-fw"></i>
+            <span>Files</span>
+          </a>
+        </li>
+        <li class="rud-6">
+          <a href="plans.html" class="black">
+            <i class="fa-regular fa-credit-card fa-fw"></i>
+            <span>Plans</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="content w-full">
+      <!-- start head  -->
+      <div class="head bg-white p-15 between-flex p-relative">
+        <div class="search p-relative">
+          <input class="p-10" placeholder="Write A Keyword" type="search" />
+        </div>
+        <div class="icons d-flex align-c">
+          <span class="notification p-relative">
+            <i class="fa-regular fa-bell fa-lg"></i>
+          </span>
+          <img src="imgs/avatar.png" alt="" />
+        </div>
+      </div>
+      <!-- end head  -->
+      <h1 class="p-relative">Profile</h1>
+      <div class="profile-page m-20">
+         <div class="overview  bg-white rud-6 d-flex">
+            <div class="avatar w-full  txt-c p-20">
+                <img src="imgs/avatar.png" alt="">
+                <h3 class="mb-10">Sharif Eldhemy</h3>
+                <span class="grey d-block mb-10 fs-14">Level 20</span>
+                <div class="level p-relative rud-6 bg-eee">
+                    <span style="width: 75%;" class="rud-6"></span>
+                </div>
+                <div class="rate mt-10">
+                    <i class="fa-solid fa-star orange"></i>
+                    <i class="fa-solid fa-star orange"></i>
+                    <i class="fa-solid fa-star orange"></i>
+                    <i class="fa-solid fa-star orange"></i>
+                    <i class="fa-solid fa-star-half-stroke orange"></i>
+                </div>
+                <p class="grey fs-14">550 Rating</p>
+            </div>
+            <div class="info-boxes w-full">
+                <div class="box txt-c-mobile p-10">
+                        <p class="grey m-0 mb-10 ">General Information</p>
+                        <div class="d-flex block-mobile align-c gap-20 wrap ">
+                            <div class="grey mr-10 p-10">Fullname: <span class="black">Sharif Eldhemy</span></div>
+                            <div class="grey mr-10 p-10">Gender: <span class="black">Male</span></div>
+                            <div class="grey mr-10 p-10">Country: <span class="black">Egypt</span></div>
+                            <label >
+                              <input type="checkbox" checked class="toggle-checkbox  ">
+                                <div class="toggle-switch"></div>
+                            </label>
+                        </div>
+                     </div>   
+                <div class="box p-10 txt-c-mobile">
+                        <p class="grey m-0 mb-10">Personal Information</p>
+                        <div class="d-flex align-c block-mobile gap-20 wrap ">
+                            <div class="grey mr-10 p-10">Email: <span class="black">Abc@gmail.com</span></div>
+                            <div class="grey mr-10 p-10">Phone: <span class="black">01019591304</span></div>
+                            <div class="grey mr-10 p-10">Date Of Birth: <span class="black">17/11/2002</span></div>
+                            <label >
+                              <input type="checkbox" class="toggle-checkbox  ">
+                                <div class="toggle-switch"></div>
+                            </label>
+                        </div>
+                     </div>   
+                <div class="box p-10 txt-c-mobile">
+                        <p class="grey m-0 mb-10">Job Information</p>
+                        <div class="d-flex block-mobile align-c gap-20 wrap ">
+                            <div class="grey mr-10 p-10">title: <span class="black">Frontend Developer</span></div>
+                            <div class="grey mr-10 p-10">Programming Language: <span class="black">JavaScript</span></div>
+                            <div class="grey mr-10 p-10">Years Of Experience: <span class="black">+4</span></div>
+                            <label >
+                              <input type="checkbox" checked class="toggle-checkbox  ">
+                                <div class="toggle-switch"></div>
+                            </label>
+                        </div>
+                     </div>   
+                <div class="box p-10 txt-c-mobile">
+                        <p class="grey m-0 mb-10">Billing Information</p>
+                        <div class="d-flex block-mobile align-c gap-20 wrap ">
+                            <div class="grey mr-10 p-10">Payment Method: <span class="black">Paypal</span></div>
+                            <div class="grey mr-10 p-10">Email: <span class="black">email@website.com</span></div>
+                            <div class="grey mr-10 p-10">Subscription: <span class="black">Monthly</span></div>
+                            <label >
+                              <input type="checkbox" class="toggle-checkbox  ">
+                                <div class="toggle-switch"></div>
+                            </label>
+                        </div>
+                     </div>   
+            </div>
+         </div> 
+         <div class="other-data d-flex gap-20 ">
+          <div class="skills txt-c-mobile bg-white rud-6 p-20">
+            <h2 class="m-0 mb-10">My Skills</h2>
+            <p class="grey m-0 fs-14 mb-20">Complete Skills List</p>
+            <ul class="m-0">
+              <li><span>HTML</span><span>Pugjs</span><span>HAML</span></li>
+                <li><span>CSS</span><span>SASS</span><span>Stylus</span></li>
+                <li><span>JavaScript</span><span>TypeScript</span></li>
+                <li><span>Vuejs</span><span>Reactjs</span></li>
+                <li><span>Jest</span><span>Jasmine</span></li>
+                <li><span>PHP</span><span>Laravel</span></li>
+                <li><span>Python</span><span>Django</span></li>
+            </ul>
+          </div>
+          <div class="activities bg-white txt-c-mobile rud-6 p-20">
+             <h2 class="m-0 mb-10">Latest Activities</h2>
+            <p class="grey m-0 fs-14 mb-20"> Latest Activities Done By The User</p>
+           <div class="activity-row between-flex">
+            <div class="image d-flex align-c">
+              <img src="imgs/activity-01.png" class="mr-10" alt="">
+              <div><p class="m-t mb-10">store</p>
+                <span class="d-block grey fs-14">Bought The Mastering Python Course</span>
+              </div>
+            </div>
+              <div class="date txt-c-mobile">
+                <span class="d-flex">18:10</span>
+                <span class="d-block grey mt-10 fs-14">Yesterday</span>
+              </div>
+           </div>
+           <div class="activity-row between-flex">
+            <div class="image d-flex align-c">
+              <img src="imgs/activity-02.png" class="mr-10" alt="">
+              <div><p class="m-t mb-10">Academy</p>
+                <span class="d-block grey fs-14">Got The PHP Certificate</span>
+              </div>
+            </div>
+              <div class="date">
+                <span class="d-flex">16:10</span>
+                <span class="d-block grey mt-10 fs-14">Yesterday</span>
+              </div>
+           </div>
+           <div class="activity-row between-flex">
+            <div class="image d-flex align-c">
+              <img src="imgs/activity-03.png" class="mr-10" alt="">
+              <div><p class="m-t mb-10">Badges</p>
+                <span class="d-block grey fs-14">Unlocked The 10 Skills Badge</span>
+              </div>
+            </div>
+              <div class="date">
+                <span class="d-flex">18:05</span>
+                <span class="d-block grey mt-10 fs-14">Yesterday</span>
+              </div>
+           </div>
+           <div class="activity-row between-flex">
+            <div class="image d-flex align-c">
+              <img src="imgs/activity-01 (1).png" class="mr-10" alt="">
+              <div><p class="m-t mb-10">store</p>
+                <span class="d-block grey fs-14">Bought The Typescript Course</span>
+              </div>
+            </div>
+              <div class="date">
+                <span class="d-flex">12:05</span>
+                <span class="d-block grey mt-10 fs-14">Yesterday</span>
+              </div>
+           </div>
+
+          </div>
+         </div>
+      </div>
+    </div>
+</body>
+</html>
